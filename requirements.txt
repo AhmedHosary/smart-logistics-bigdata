@@ -1,0 +1,6 @@
+pyspark
+pandas
+scikit-learn
+kafka-python
+joblib
+pyflink
