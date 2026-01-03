@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Spark logs
+spark-warehouse/
+logs/
+
+# Hadoop
+tmp/
+data/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+
